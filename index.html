@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLENGER KAMUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Kamus<span>Abayy</span></h1>
+        <div id="status" class="status-badge">Nunggu file TXT masuk bro...</div>
+    </header>
+    
+    <div class="card upload-section">
+        <input type="file" id="fileTXT" accept=".txt" hidden>
+        <button onclick="document.getElementById('fileTXT').click()" class="btn-secondary">
+            📁 Masukkan Database KBBI (.txt)
+        </button>
+    </div>
+
+    <div class="card solver-card">
+        <div class="solver-inputs">
+            <div class="input-box">
+                <label>Awalan</label>
+                <input type="text" id="prefixInput" placeholder="a" disabled>
+            </div>
+            <div class="divider">...</div>
+            <div class="input-box">
+                <label>Akhiran</label>
+                <input type="text" id="suffixInput" placeholder="s" disabled>
+            </div>
+        </div>
+
+        <div class="action-row">
+            <div class="select-wrapper">
+                <select id="sortType" disabled>
+                    <option value="default">Urutan: Bawaan</option>
+                    <option value="short">Urutan: Terpendek</option>
+                    <option value="long">Urutan: Terpanjang</option>
+                </select>
+            </div>
+            <button id="searchBtn" class="btn-primary" disabled>GEREBEK KATA</button>
+        </div>
+    </div>
+
+    <div id="results-container" class="results-area">
+        <div id="results-count"></div>
+        <div id="results-list">
+            <div class="empty-state">Belum ada kata yang dicari.</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
